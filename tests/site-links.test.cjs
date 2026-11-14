@@ -8,7 +8,7 @@ const root = path.resolve(__dirname, "..");
 const htmlFiles = [
   "index.html",
   "en/index.html",
-  "challenge/fox-flight.html",
+  "posts/index.html",
   "discover/prague-in-roblox.html",
   "creators/index.html",
   "guide/coin-merge-guide.html",
@@ -48,7 +48,7 @@ test("sitemap includes all public HTML entry points", () => {
 });
 
 test("funnel pages can use configured Roblox Share Links", () => {
-  const pages = ["challenge/fox-flight.html", "discover/prague-in-roblox.html", "creators/index.html", "guide/coin-merge-guide.html", "guide/roblox-tycoon-to-play-with-friends.html"];
+  const pages = ["posts/index.html", "discover/prague-in-roblox.html", "creators/index.html", "guide/coin-merge-guide.html", "guide/roblox-tycoon-to-play-with-friends.html"];
   for (const p of pages) {
     const html = fs.readFileSync(path.join(root, p), "utf8");
     assert.match(html, /data-play/, p);

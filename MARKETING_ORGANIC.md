@@ -5,7 +5,6 @@ Owner-facing implementation document. All promotion must be authentic, non-spamm
 ## What is live in this repository
 
 - Home: https://molotroka123-cell.github.io/swapme-fox-city/
-- Fox Flight challenge: https://molotroka123-cell.github.io/swapme-fox-city/challenge/fox-flight.html
 - Prague discovery: https://molotroka123-cell.github.io/swapme-fox-city/discover/prague-in-roblox.html
 - Tycoon guide (English): https://molotroka123-cell.github.io/swapme-fox-city/guide/roblox-tycoon-to-play-with-friends.html
 - Coin merge guide (Russian): https://molotroka123-cell.github.io/swapme-fox-city/guide/coin-merge-guide.html
@@ -18,11 +17,11 @@ The landing **does not auto-redirect** at the launch deadline. It lets visitors 
 
 | # | Internet channel and genuine content | Entry page | In-game action | Next loop |
 |---|---|---|---|---|
-| 1 | TikTok / Shorts: genuine Fox Flight near-miss, "Can you do better?" | Fox Flight challenge | Try a real run | Friend posts a better run |
+| 1 | TikTok / Shorts: genuine "Merge 3 → GOLD" moment from the live game | Home (?src=tiktok) | First merge | Friend posts their booth |
 | 2 | Google search: "Roblox tycoon with friends" and useful how-to | English tycoon guide | First booth / merge | Progress diary series |
 | 3 | Pinterest pins: illustrated Prague-inspired game skyline, marked concept if not gameplay | Prague discovery | Explore city | User shares screenshot |
 | 4 | Reddit **where self-promotion is permitted**: build-in-public technical devlog, map design tradeoffs, feedback request | Prague discovery | Explore / feedback | Devlog update |
-| 5 | Discord community events **only in channels that permit them**: a real player challenge, no unsolicited DMs | Fox Flight challenge | Attempt / share result | Next weekly challenge |
+| 5 | Discord community events **only in channels that permit them**: a real city photo hunt, no unsolicited DMs | Prague discovery | Explore / share screenshot | Next weekly photo hunt |
 | 6 | Small YouTube/Twitch creators: voluntary genuine gameplay review and creator kit | Creator kit | Stream and play | Viewer joins game |
 | 7 | Prague / Czech game-design communities: "we recreated Prague vibes in Roblox" behind-the-scenes comparisons | Prague discovery | Explore city | Community photo hunt |
 | 8 | Roblox game design tutorials: original how-to on coin merging and safe trading | Coin merge guide | Try mechanic | Friend asks for guide |
@@ -33,10 +32,10 @@ Never claim a mechanic, challenge, reward, score or event is available until tes
 
 Use these as public links. UTM query parameters label the source **but do not measure conversion by themselves**. Analytics and official Roblox Share Links need separate configuration.
 
-- TikTok Fox Flight:
-  https://molotroka123-cell.github.io/swapme-fox-city/challenge/fox-flight.html?utm_source=tiktok&utm_medium=organic&utm_campaign=flight
-- YouTube Shorts Fox Flight:
-  https://molotroka123-cell.github.io/swapme-fox-city/challenge/fox-flight.html?utm_source=youtube&utm_medium=organic&utm_campaign=flight
+- TikTok home:
+  https://molotroka123-cell.github.io/swapme-fox-city/en/?src=tiktok
+- YouTube Shorts home:
+  https://molotroka123-cell.github.io/swapme-fox-city/en/?src=youtube
 - Pinterest Prague:
   https://molotroka123-cell.github.io/swapme-fox-city/discover/prague-in-roblox.html?utm_source=pinterest&utm_medium=organic&utm_campaign=prague
 - Reddit Prague devlog:
@@ -52,7 +51,7 @@ Do not append arbitrary query parameters to the Roblox game URL and assume Roblo
 
 ## Copy bank (test real footage only)
 
-- EN Fox Flight: "Can you finish this Fox Flight route? Here is my real attempt. Try it in SwapMe Fox City."
+- EN Merge: "Three coins, one GOLD coin. Here is my real merge in SwapMe Fox City."
 - EN Prague: "We built a Prague-inspired world in Roblox. Can you find the tram and castle?"
 - EN Tycoon: "Day 1 of my coin tycoon: from one booth to a whole district."
 - EN Creator: "Small Roblox creators: looking for a new city to explore? Here's the game and creator kit."
@@ -64,7 +63,7 @@ The first 2 seconds of each clip must show actual in-game action or a clearly la
 ## 14-day zero-ad-spend sprint
 
 - Days 1–2: F5 playtest, verify every advertised mechanic, capture 15–20 real gameplay clips; validate all site links on mobile.
-- Days 3–4: Publish one genuine Fox Flight challenge clip and one Prague city clip to owned accounts. Respect platform rate limits.
+- Days 3–4: Publish one genuine Merge 3 → GOLD clip and one Prague city clip to owned accounts. Respect platform rate limits.
 - Days 5–6: Publish an original tycoon how-to video and link the relevant guide.
 - Day 7: Compare visits and actual Roblox session starts **only if attribution has been configured**. Otherwise report link clicks as unavailable.
 - Days 8–9: Release creator kit and invite a small number of relevant creators individually with context and no mass DMs.

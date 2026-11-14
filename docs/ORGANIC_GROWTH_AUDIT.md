@@ -22,7 +22,7 @@ The landing page does not collect visitor identifiers or send analytics. `src` s
 ## Organic internet funnels to test (free distribution)
 | Source | Content idea | Landing CTA | Roblox action | Main KPI |
 |---|---|---|---|---|
-| TikTok | Fox Flight near-miss and rematch | Fox Flight Challenge | First flight completed | Play-through |
+| TikTok | Merge 3 → GOLD moment | Home (?src=tiktok) | First merge | Play-through |
 | YouTube Shorts | Tycoon 0-to-city episode | Tycoon from Zero | First booth unlocked | D1 return |
 | Reddit (relevant communities, rules first) | Genuine devlog / player feedback request | Honest development story | Test gameplay | Quality feedback |
 | Pinterest | Prague-inspired city screenshots | Explore Fox City | Explore a district | Search impressions |
